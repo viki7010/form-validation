@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+    <div class="container">
+    <form action="#" id="form" class="form" autocomplete="off">
+        <h1>Registration Form</h1>
+        <div class="form-group">
+            <label for="username">UserName</label>
+            <input type="text" id="username" data-name="username" placeholder="Enter Username"/>
+            <p>Error Message</p>
+        </div>
+        <div class="form-group Error">
+            <label for="email">Email</label>
+            <input type="text" id="email" data-name="email id" placeholder="Enter Email id"/>
+            <p>Error Message</p>
+        </div>
+        <div class="form-group">
+            <label for="password">password</label>
+            <input type="password" id="password" data-name="password" placeholder="Enter password"/>
+            <p>Error Message</p>
+        </div>
+        <div class="form-group">
+            <label for="password2">Confirm password</label>
+            <input type="password" id="password2" data-name="consfirm password" placeholder="Enter Confirm password"/>
+            <p>Error Message</p>
+        </div>
+        <button type="submit">Register</button>
+    </form>
+
+    
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
